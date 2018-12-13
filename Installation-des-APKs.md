@@ -10,3 +10,5 @@ Les différentes versions du jeu sont disponibles dans le dépôt Github, dans l
 * Dans ce cas, cliquez sur paramètres et cocher "_Sources inconnues_".
 * L'installation commence alors.
 * A la fin, lancez le jeu.
+
+_Remarque : L'installation pose problèmes sur certains téléphones sans explications_
